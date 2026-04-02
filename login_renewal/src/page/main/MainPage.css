@@ -1,0 +1,27 @@
+/* src/page/main/MainPage.css */
+
+/* 메인 페이지 역시 화면 가운데 정렬 및 배경색 처리 */
+.main-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f2f5;
+}
+
+/* 텍스트와 버튼을 묶어주는 내부 흰색 박스 디자인 */
+.main-content {
+  text-align: center;
+  padding: 40px 60px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* "로그인 성공" 문구 강조 및 여백 설정 */
+.success-text {
+  margin-top: 0;
+  margin-bottom: 30px !important;
+  color: #52c41a !important; /* 성공(Success)을 의미하는 AntD 초록색 톤 */
+  font-weight: bold;
+}
